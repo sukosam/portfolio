@@ -19,3 +19,17 @@ I turn findings into clear summaries and recommendations that non-technical stak
 
 **🔄 My Typical Workflow**
 `Understand the question → Clean the data → Analyze → Visualize → Recommend`
+# SALES ANALYSIS DASHBOARD (JAN-JUNE) PREPARED BY ADETONA ADESUNKANMI SAMUEL
+## Business Problem
+A sales team needs a clear view of how the business is performing. This dashboard answers:
+- What are total sales, cost, and profit for the period?
+- Which countries generate the most sales and profit?
+- How did sales trend month by month from January to June?
+- Which products contribute the most profit?
+- How do individual salespeople perform?
+## Process
+1. **Data cleaning (Power Query):** [e.g. fixed data types, removed duplicates, checked for blanks]
+2. **Data modelling:** [e.g. related the sales table to the product and people tables]
+3. **DAX measures:** [e.g. Total Sales, Total Profit, Profit Margin,Profit Percentage]
+4. **Visualisation:** KPI cards, sales and profit by country, monthly sales trend, top 5 products by profit, salesperson list, product and  country slicer for filtering.
+
